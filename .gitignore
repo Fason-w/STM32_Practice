@@ -1,0 +1,10 @@
+# 忽略所有 Keil 界面缓存文件（不管用户名是什么）
+*.uvguix.*
+
+# 忽略飞控代码的编译产物
+FlyCraft/飞控代码/Objects/
+FlyCraft/飞控代码/Listings/
+
+# 忽略遥控代码的编译产物
+FlyCraft/遥控代码/Objects/
+FlyCraft/遥控代码/Listings/
